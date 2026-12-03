@@ -29,12 +29,12 @@
             to="/#cv"
             class="page-link"
           />
-          <q-route-tab
+          <!--<q-route-tab
             name="about"
             label="About"
             to="/#about"
             class="page-link"
-          />
+          />-->
           <q-route-tab
             name="contact"
             label="Contact"
